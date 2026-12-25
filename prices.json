@@ -3,126 +3,262 @@
   "pair": "USDT/SDG",
   "side": "BUY",
   "payment_method": "BankofKhartoum",
-  "updated_at_utc": "2026-12-25T03:46:36.140431+00:00",
+  "updated_at_utc": "2026-12-25T12:47:37.752726+00:00",
   "offers": [
     {
-      "price": 13184.0,
-      "min_transaction_raw": 98.6,
-      "max_transaction_raw": 189.62,
+      "price": 13120.0,
+      "min_transaction_raw": 76.21,
+      "max_transaction_raw": 5716.46,
       "raw_ad": {
-        "adNo": "12959183499199746048",
-        "price": 13184.0,
+        "adNo": "13964293700011053056",
+        "price": 13120.0,
         "fiat": "SDG",
         "fiatSymbol": "ج.س.",
         "fiatScale": 2,
         "asset": "USDT",
         "assetScale": 2,
         "priceScale": 2,
-        "minTransAmount": 98.6,
-        "maxTransAmount": 189.62,
-        "tradableAmount": 100.0,
+        "minTransAmount": 76.21,
+        "maxTransAmount": 5716.46,
+        "tradableAmount": 266.11,
         "payTimeLimit": 15,
         "tradeMethods": [
           "BankofKhartoum"
         ],
         "advertiser": {
-          "nickName": "jee_do",
-          "userType": "user",
-          "monthOrderCount": 35,
-          "monthFinishRate": 1.0,
+          "nickName": "彡TANZEL彡",
+          "userType": "merchant",
+          "monthOrderCount": 1204,
+          "monthFinishRate": 0.997,
           "positiveRate": 1.0,
           "merchantGroupMember": false
         }
       },
-      "available_usdt": 100.0,
-      "advertiser": "jee_do",
-      "completion_rate": 1.0,
-      "monthly_orders": 35
+      "available_usdt": 266.11,
+      "advertiser": "彡TANZEL彡",
+      "completion_rate": 0.997,
+      "monthly_orders": 1204
     },
     {
-      "price": 13210.9,
-      "min_transaction_raw": 105.97,
-      "max_transaction_raw": 189.23,
+      "price": 13140.0,
+      "min_transaction_raw": 76.1,
+      "max_transaction_raw": 5707.76,
       "raw_ad": {
-        "adNo": "12969288455652122624",
-        "price": 13210.9,
+        "adNo": "13933934322069053440",
+        "price": 13140.0,
         "fiat": "SDG",
         "fiatSymbol": "ج.س.",
         "fiatScale": 2,
         "asset": "USDT",
         "assetScale": 2,
         "priceScale": 2,
-        "minTransAmount": 105.97,
-        "maxTransAmount": 189.23,
-        "tradableAmount": 105.98,
+        "minTransAmount": 76.1,
+        "maxTransAmount": 5707.76,
+        "tradableAmount": 1500.0,
         "payTimeLimit": 15,
         "tradeMethods": [
           "BankofKhartoum"
         ],
         "advertiser": {
-          "nickName": "Abu_Zaher-",
-          "userType": "user",
-          "monthOrderCount": 196,
-          "monthFinishRate": 0.966,
+          "nickName": "ELMEGDAD",
+          "userType": "merchant",
+          "monthOrderCount": 356,
+          "monthFinishRate": 0.995,
           "positiveRate": 1.0,
           "merchantGroupMember": false
         }
       },
-      "available_usdt": 105.98,
-      "advertiser": "Abu_Zaher-",
-      "completion_rate": 0.966,
-      "monthly_orders": 196
+      "available_usdt": 1500.0,
+      "advertiser": "ELMEGDAD",
+      "completion_rate": 0.995,
+      "monthly_orders": 356
     },
     {
-      "price": 13228.7,
-      "min_transaction_raw": 188.9,
-      "max_transaction_raw": 188.98,
+      "price": 13149.0,
+      "min_transaction_raw": 68.44,
+      "max_transaction_raw": 68.44,
       "raw_ad": {
-        "adNo": "12966078909727387648",
-        "price": 13228.7,
+        "adNo": "12884528921725607936",
+        "price": 13149.0,
         "fiat": "SDG",
         "fiatSymbol": "ج.س.",
         "fiatScale": 2,
         "asset": "USDT",
         "assetScale": 2,
         "priceScale": 2,
-        "minTransAmount": 188.9,
-        "maxTransAmount": 188.98,
+        "minTransAmount": 68.44,
+        "maxTransAmount": 68.44,
+        "tradableAmount": 128.71,
+        "payTimeLimit": 15,
+        "tradeMethods": [
+          "BankofKhartoum"
+        ],
+        "advertiser": {
+          "nickName": "Alburaiki1993",
+          "userType": "user",
+          "monthOrderCount": 23,
+          "monthFinishRate": 0.885,
+          "positiveRate": 0.99819981,
+          "merchantGroupMember": false
+        }
+      },
+      "available_usdt": 128.71,
+      "advertiser": "Alburaiki1993",
+      "completion_rate": 0.885,
+      "monthly_orders": 23
+    },
+    {
+      "price": 13150.0,
+      "min_transaction_raw": 38.02,
+      "max_transaction_raw": 190.11,
+      "raw_ad": {
+        "adNo": "12969757103701688320",
+        "price": 13150.0,
+        "fiat": "SDG",
+        "fiatSymbol": "ج.س.",
+        "fiatScale": 2,
+        "asset": "USDT",
+        "assetScale": 2,
+        "priceScale": 2,
+        "minTransAmount": 38.02,
+        "maxTransAmount": 190.11,
+        "tradableAmount": 88.32,
+        "payTimeLimit": 15,
+        "tradeMethods": [
+          "BankofKhartoum"
+        ],
+        "advertiser": {
+          "nickName": "HoriZon_CryPtoSD",
+          "userType": "user",
+          "monthOrderCount": 598,
+          "monthFinishRate": 0.997,
+          "positiveRate": 0.99415204,
+          "merchantGroupMember": false
+        }
+      },
+      "available_usdt": 88.32,
+      "advertiser": "HoriZon_CryPtoSD",
+      "completion_rate": 0.997,
+      "monthly_orders": 598
+    },
+    {
+      "price": 13155.0,
+      "min_transaction_raw": 190.04,
+      "max_transaction_raw": 190.04,
+      "raw_ad": {
+        "adNo": "12969076586380406784",
+        "price": 13155.0,
+        "fiat": "SDG",
+        "fiatSymbol": "ج.س.",
+        "fiatScale": 2,
+        "asset": "USDT",
+        "assetScale": 2,
+        "priceScale": 2,
+        "minTransAmount": 190.04,
+        "maxTransAmount": 190.04,
+        "tradableAmount": 194.99,
+        "payTimeLimit": 15,
+        "tradeMethods": [
+          "BankofKhartoum"
+        ],
+        "advertiser": {
+          "nickName": "Monim129",
+          "userType": "user",
+          "monthOrderCount": 154,
+          "monthFinishRate": 0.94,
+          "positiveRate": 1.0,
+          "merchantGroupMember": false
+        }
+      },
+      "available_usdt": 194.99,
+      "advertiser": "Monim129",
+      "completion_rate": 0.94,
+      "monthly_orders": 154
+    },
+    {
+      "price": 13157.0,
+      "min_transaction_raw": 189.93,
+      "max_transaction_raw": 190.01,
+      "raw_ad": {
+        "adNo": "12968971498349551616",
+        "price": 13157.0,
+        "fiat": "SDG",
+        "fiatSymbol": "ج.س.",
+        "fiatScale": 2,
+        "asset": "USDT",
+        "assetScale": 2,
+        "priceScale": 2,
+        "minTransAmount": 189.93,
+        "maxTransAmount": 190.01,
         "tradableAmount": 200.0,
         "payTimeLimit": 15,
         "tradeMethods": [
           "BankofKhartoum"
         ],
         "advertiser": {
-          "nickName": "AL_Habeeb",
+          "nickName": "mahmoudassdusdt",
           "userType": "user",
-          "monthOrderCount": 184,
-          "monthFinishRate": 0.995,
+          "monthOrderCount": 77,
+          "monthFinishRate": 0.94,
           "positiveRate": 1.0,
           "merchantGroupMember": false
         }
       },
       "available_usdt": 200.0,
-      "advertiser": "AL_Habeeb",
-      "completion_rate": 0.995,
-      "monthly_orders": 184
+      "advertiser": "mahmoudassdusdt",
+      "completion_rate": 0.94,
+      "monthly_orders": 77
     },
     {
-      "price": 13235.0,
-      "min_transaction_raw": 75.55,
-      "max_transaction_raw": 188.89,
+      "price": 13158.98,
+      "min_transaction_raw": 7.59,
+      "max_transaction_raw": 189.98,
       "raw_ad": {
-        "adNo": "12969100978056896512",
-        "price": 13235.0,
+        "adNo": "12968703723873181696",
+        "price": 13158.98,
         "fiat": "SDG",
         "fiatSymbol": "ج.س.",
         "fiatScale": 2,
         "asset": "USDT",
         "assetScale": 2,
         "priceScale": 2,
-        "minTransAmount": 75.55,
-        "maxTransAmount": 188.89,
-        "tradableAmount": 5020.92,
+        "minTransAmount": 7.59,
+        "maxTransAmount": 189.98,
+        "tradableAmount": 8.61,
+        "payTimeLimit": 15,
+        "tradeMethods": [
+          "BankofKhartoum"
+        ],
+        "advertiser": {
+          "nickName": "MAZENKAML003",
+          "userType": "user",
+          "monthOrderCount": 1883,
+          "monthFinishRate": 0.98,
+          "positiveRate": 0.99479166,
+          "merchantGroupMember": false
+        }
+      },
+      "available_usdt": 8.61,
+      "advertiser": "MAZENKAML003",
+      "completion_rate": 0.98,
+      "monthly_orders": 1883
+    },
+    {
+      "price": 13159.0,
+      "min_transaction_raw": 75.99,
+      "max_transaction_raw": 189.98,
+      "raw_ad": {
+        "adNo": "12969100978056896512",
+        "price": 13159.0,
+        "fiat": "SDG",
+        "fiatSymbol": "ج.س.",
+        "fiatScale": 2,
+        "asset": "USDT",
+        "assetScale": 2,
+        "priceScale": 2,
+        "minTransAmount": 75.99,
+        "maxTransAmount": 189.98,
+        "tradableAmount": 2911.18,
         "payTimeLimit": 15,
         "tradeMethods": [
           "BankofKhartoum"
@@ -130,575 +266,428 @@
         "advertiser": {
           "nickName": "Alraeed",
           "userType": "user",
-          "monthOrderCount": 215,
-          "monthFinishRate": 0.973,
-          "positiveRate": 0.96222222,
+          "monthOrderCount": 231,
+          "monthFinishRate": 0.975,
+          "positiveRate": 0.9624724,
           "merchantGroupMember": false
         }
       },
-      "available_usdt": 5020.92,
+      "available_usdt": 2911.18,
       "advertiser": "Alraeed",
-      "completion_rate": 0.973,
-      "monthly_orders": 215
+      "completion_rate": 0.975,
+      "monthly_orders": 231
     },
     {
-      "price": 13240.0,
-      "min_transaction_raw": 0.75,
-      "max_transaction_raw": 188.82,
+      "price": 13160.0,
+      "min_transaction_raw": 3.79,
+      "max_transaction_raw": 189.96,
       "raw_ad": {
-        "adNo": "12967039705125642240",
-        "price": 13240.0,
+        "adNo": "12968639164676370432",
+        "price": 13160.0,
         "fiat": "SDG",
         "fiatSymbol": "ج.س.",
         "fiatScale": 2,
         "asset": "USDT",
         "assetScale": 2,
         "priceScale": 2,
-        "minTransAmount": 0.75,
-        "maxTransAmount": 188.82,
-        "tradableAmount": 89.97,
+        "minTransAmount": 3.79,
+        "maxTransAmount": 189.96,
+        "tradableAmount": 385.61,
         "payTimeLimit": 15,
         "tradeMethods": [
           "BankofKhartoum",
-          "fawry",
-          "SudaneseIslamicBank"
+          "mycashi"
         ],
         "advertiser": {
-          "nickName": "_Has_snWl_e_D_",
+          "nickName": "NADAHAROOUN",
           "userType": "user",
-          "monthOrderCount": 854,
-          "monthFinishRate": 0.928,
-          "positiveRate": 0.97029702,
+          "monthOrderCount": 524,
+          "monthFinishRate": 0.943,
+          "positiveRate": 0.9875,
           "merchantGroupMember": false
         }
       },
-      "available_usdt": 89.97,
-      "advertiser": "_Has_snWl_e_D_",
-      "completion_rate": 0.928,
-      "monthly_orders": 854
+      "available_usdt": 385.61,
+      "advertiser": "NADAHAROOUN",
+      "completion_rate": 0.943,
+      "monthly_orders": 524
     },
     {
-      "price": 13252.0,
-      "min_transaction_raw": 0.37,
-      "max_transaction_raw": 188.65,
+      "price": 13164.0,
+      "min_transaction_raw": 37.98,
+      "max_transaction_raw": 189.91,
       "raw_ad": {
-        "adNo": "12955896745066913792",
-        "price": 13252.0,
+        "adNo": "12968848170313379840",
+        "price": 13164.0,
         "fiat": "SDG",
         "fiatSymbol": "ج.س.",
         "fiatScale": 2,
         "asset": "USDT",
         "assetScale": 2,
         "priceScale": 2,
-        "minTransAmount": 0.37,
-        "maxTransAmount": 188.65,
-        "tradableAmount": 500.0,
+        "minTransAmount": 37.98,
+        "maxTransAmount": 189.91,
+        "tradableAmount": 577.37,
+        "payTimeLimit": 15,
+        "tradeMethods": [
+          "OmdurmanNationalBank",
+          "BankofKhartoum"
+        ],
+        "advertiser": {
+          "nickName": "Alfarnib",
+          "userType": "user",
+          "monthOrderCount": 174,
+          "monthFinishRate": 0.973,
+          "positiveRate": 1.0,
+          "merchantGroupMember": false
+        }
+      },
+      "available_usdt": 577.37,
+      "advertiser": "Alfarnib",
+      "completion_rate": 0.973,
+      "monthly_orders": 174
+    },
+    {
+      "price": 13165.0,
+      "min_transaction_raw": 100.7,
+      "max_transaction_raw": 189.89,
+      "raw_ad": {
+        "adNo": "12969288455652122624",
+        "price": 13165.0,
+        "fiat": "SDG",
+        "fiatSymbol": "ج.س.",
+        "fiatScale": 2,
+        "asset": "USDT",
+        "assetScale": 2,
+        "priceScale": 2,
+        "minTransAmount": 100.7,
+        "maxTransAmount": 189.89,
+        "tradableAmount": 100.71,
         "payTimeLimit": 15,
         "tradeMethods": [
           "BankofKhartoum"
         ],
         "advertiser": {
-          "nickName": "mohamedahmedfox",
+          "nickName": "Abu_Zaher-",
           "userType": "user",
-          "monthOrderCount": 135,
-          "monthFinishRate": 0.958,
-          "positiveRate": 0.98837209,
+          "monthOrderCount": 200,
+          "monthFinishRate": 0.962,
+          "positiveRate": 1.0,
           "merchantGroupMember": false
         }
       },
-      "available_usdt": 500.0,
-      "advertiser": "mohamedahmedfox",
-      "completion_rate": 0.958,
-      "monthly_orders": 135
+      "available_usdt": 100.71,
+      "advertiser": "Abu_Zaher-",
+      "completion_rate": 0.962,
+      "monthly_orders": 200
     },
     {
-      "price": 13299.0,
-      "min_transaction_raw": 37.59,
-      "max_transaction_raw": 187.98,
+      "price": 13165.0,
+      "min_transaction_raw": 11.39,
+      "max_transaction_raw": 75.95,
       "raw_ad": {
-        "adNo": "12969594291858722816",
-        "price": 13299.0,
+        "adNo": "12969108574193299456",
+        "price": 13165.0,
         "fiat": "SDG",
         "fiatSymbol": "ج.س.",
         "fiatScale": 2,
         "asset": "USDT",
         "assetScale": 2,
         "priceScale": 2,
-        "minTransAmount": 37.59,
-        "maxTransAmount": 187.98,
+        "minTransAmount": 11.39,
+        "maxTransAmount": 75.95,
+        "tradableAmount": 120.0,
+        "payTimeLimit": 15,
+        "tradeMethods": [
+          "BankofKhartoum"
+        ],
+        "advertiser": {
+          "nickName": "aldosh_stor",
+          "userType": "user",
+          "monthOrderCount": 1018,
+          "monthFinishRate": 0.997,
+          "positiveRate": 1.0,
+          "merchantGroupMember": false
+        }
+      },
+      "available_usdt": 120.0,
+      "advertiser": "aldosh_stor",
+      "completion_rate": 0.997,
+      "monthly_orders": 1018
+    },
+    {
+      "price": 13166.0,
+      "min_transaction_raw": 7.59,
+      "max_transaction_raw": 189.88,
+      "raw_ad": {
+        "adNo": "12969195512575541248",
+        "price": 13166.0,
+        "fiat": "SDG",
+        "fiatSymbol": "ج.س.",
+        "fiatScale": 2,
+        "asset": "USDT",
+        "assetScale": 2,
+        "priceScale": 2,
+        "minTransAmount": 7.59,
+        "maxTransAmount": 189.88,
+        "tradableAmount": 84.58,
+        "payTimeLimit": 15,
+        "tradeMethods": [
+          "BankofKhartoum"
+        ],
+        "advertiser": {
+          "nickName": "Nice-M",
+          "userType": "user",
+          "monthOrderCount": 456,
+          "monthFinishRate": 0.949,
+          "positiveRate": 1.0,
+          "merchantGroupMember": false
+        }
+      },
+      "available_usdt": 84.58,
+      "advertiser": "Nice-M",
+      "completion_rate": 0.949,
+      "monthly_orders": 456
+    },
+    {
+      "price": 13169.0,
+      "min_transaction_raw": 37.96,
+      "max_transaction_raw": 189.83,
+      "raw_ad": {
+        "adNo": "12969476873194037248",
+        "price": 13169.0,
+        "fiat": "SDG",
+        "fiatSymbol": "ج.س.",
+        "fiatScale": 2,
+        "asset": "USDT",
+        "assetScale": 2,
+        "priceScale": 2,
+        "minTransAmount": 37.96,
+        "maxTransAmount": 189.83,
+        "tradableAmount": 1130.0,
+        "payTimeLimit": 15,
+        "tradeMethods": [
+          "BankofKhartoum"
+        ],
+        "advertiser": {
+          "nickName": "Bibo_store",
+          "userType": "user",
+          "monthOrderCount": 117,
+          "monthFinishRate": 0.952,
+          "positiveRate": 0.98095238,
+          "merchantGroupMember": false
+        }
+      },
+      "available_usdt": 1130.0,
+      "advertiser": "Bibo_store",
+      "completion_rate": 0.952,
+      "monthly_orders": 117
+    },
+    {
+      "price": 13169.99,
+      "min_transaction_raw": 75.93,
+      "max_transaction_raw": 2277.9,
+      "raw_ad": {
+        "adNo": "13916481363349213184",
+        "price": 13169.99,
+        "fiat": "SDG",
+        "fiatSymbol": "ج.س.",
+        "fiatScale": 2,
+        "asset": "USDT",
+        "assetScale": 2,
+        "priceScale": 2,
+        "minTransAmount": 75.93,
+        "maxTransAmount": 2277.9,
+        "tradableAmount": 1645.99,
+        "payTimeLimit": 15,
+        "tradeMethods": [
+          "BankofKhartoum"
+        ],
+        "advertiser": {
+          "nickName": "Mohammed-Alfatih",
+          "userType": "merchant",
+          "monthOrderCount": 240,
+          "monthFinishRate": 1.0,
+          "positiveRate": 1.0,
+          "merchantGroupMember": false
+        }
+      },
+      "available_usdt": 1645.99,
+      "advertiser": "Mohammed-Alfatih",
+      "completion_rate": 1.0,
+      "monthly_orders": 240
+    },
+    {
+      "price": 13175.0,
+      "min_transaction_raw": 22.77,
+      "max_transaction_raw": 189.75,
+      "raw_ad": {
+        "adNo": "12969638107266162688",
+        "price": 13175.0,
+        "fiat": "SDG",
+        "fiatSymbol": "ج.س.",
+        "fiatScale": 2,
+        "asset": "USDT",
+        "assetScale": 2,
+        "priceScale": 2,
+        "minTransAmount": 22.77,
+        "maxTransAmount": 189.75,
         "tradableAmount": 400.0,
         "payTimeLimit": 15,
         "tradeMethods": [
           "BankofKhartoum"
         ],
         "advertiser": {
-          "nickName": "Gazafi_653",
+          "nickName": "MAxxxx_Crypto",
           "userType": "user",
-          "monthOrderCount": 182,
-          "monthFinishRate": 0.92,
+          "monthOrderCount": 391,
+          "monthFinishRate": 0.976,
           "positiveRate": 1.0,
           "merchantGroupMember": false
         }
       },
       "available_usdt": 400.0,
-      "advertiser": "Gazafi_653",
-      "completion_rate": 0.92,
-      "monthly_orders": 182
+      "advertiser": "MAxxxx_Crypto",
+      "completion_rate": 0.976,
+      "monthly_orders": 391
     },
     {
-      "price": 13300.0,
-      "min_transaction_raw": 187.96,
-      "max_transaction_raw": 187.96,
+      "price": 13180.0,
+      "min_transaction_raw": 7.58,
+      "max_transaction_raw": 189.68,
       "raw_ad": {
-        "adNo": "12969082673068195840",
-        "price": 13300.0,
+        "adNo": "12959909460603265024",
+        "price": 13180.0,
         "fiat": "SDG",
         "fiatSymbol": "ج.س.",
         "fiatScale": 2,
         "asset": "USDT",
         "assetScale": 2,
         "priceScale": 2,
-        "minTransAmount": 187.96,
-        "maxTransAmount": 187.96,
-        "tradableAmount": 1344.2,
+        "minTransAmount": 7.58,
+        "maxTransAmount": 189.68,
+        "tradableAmount": 70.29,
         "payTimeLimit": 15,
         "tradeMethods": [
-          "fawry",
+          "BankofKhartoum",
           "OmdurmanNationalBank",
-          "BankofKhartoum"
+          "mycashi"
         ],
         "advertiser": {
-          "nickName": "Dan-Ameen",
+          "nickName": "Major_tarig",
           "userType": "user",
-          "monthOrderCount": 320,
-          "monthFinishRate": 1.0,
+          "monthOrderCount": 671,
+          "monthFinishRate": 0.999,
           "positiveRate": 1.0,
           "merchantGroupMember": false
         }
       },
-      "available_usdt": 1344.2,
-      "advertiser": "Dan-Ameen",
-      "completion_rate": 1.0,
-      "monthly_orders": 320
+      "available_usdt": 70.29,
+      "advertiser": "Major_tarig",
+      "completion_rate": 0.999,
+      "monthly_orders": 671
     },
     {
-      "price": 13341.52,
-      "min_transaction_raw": 37.47,
-      "max_transaction_raw": 187.38,
+      "price": 13187.0,
+      "min_transaction_raw": 37.91,
+      "max_transaction_raw": 189.58,
       "raw_ad": {
-        "adNo": "12969139115145482240",
-        "price": 13341.52,
+        "adNo": "12969556605421584384",
+        "price": 13187.0,
         "fiat": "SDG",
         "fiatSymbol": "ج.س.",
         "fiatScale": 2,
         "asset": "USDT",
         "assetScale": 2,
         "priceScale": 2,
-        "minTransAmount": 37.47,
-        "maxTransAmount": 187.38,
-        "tradableAmount": 347.0,
+        "minTransAmount": 37.91,
+        "maxTransAmount": 189.58,
+        "tradableAmount": 435.6,
         "payTimeLimit": 15,
         "tradeMethods": [
           "BankofKhartoum"
         ],
         "advertiser": {
-          "nickName": "Aylin_The_Queen",
+          "nickName": "User-b99277xe",
           "userType": "user",
-          "monthOrderCount": 285,
-          "monthFinishRate": 0.983,
-          "positiveRate": 0.98709677,
+          "monthOrderCount": 52,
+          "monthFinishRate": 0.946,
+          "positiveRate": 1.0,
           "merchantGroupMember": false
         }
       },
-      "available_usdt": 347.0,
-      "advertiser": "Aylin_The_Queen",
-      "completion_rate": 0.983,
-      "monthly_orders": 285
+      "available_usdt": 435.6,
+      "advertiser": "User-b99277xe",
+      "completion_rate": 0.946,
+      "monthly_orders": 52
     },
     {
-      "price": 13342.9,
-      "min_transaction_raw": 3.74,
-      "max_transaction_raw": 94.5,
+      "price": 13199.0,
+      "min_transaction_raw": 45.45,
+      "max_transaction_raw": 189.4,
       "raw_ad": {
-        "adNo": "12967635949066215424",
-        "price": 13342.9,
+        "adNo": "12962479328305430528",
+        "price": 13199.0,
         "fiat": "SDG",
         "fiatSymbol": "ج.س.",
         "fiatScale": 2,
         "asset": "USDT",
         "assetScale": 2,
         "priceScale": 2,
-        "minTransAmount": 3.74,
-        "maxTransAmount": 94.5,
+        "minTransAmount": 45.45,
+        "maxTransAmount": 189.4,
         "tradableAmount": 100.0,
         "payTimeLimit": 15,
         "tradeMethods": [
-          "BankofKhartoum",
-          "OmdurmanNationalBank"
+          "BankofKhartoum"
         ],
         "advertiser": {
-          "nickName": "P2P-d74829zb",
+          "nickName": "Jedo_Mukhtar",
           "userType": "user",
-          "monthOrderCount": 50,
-          "monthFinishRate": 0.962,
+          "monthOrderCount": 32,
+          "monthFinishRate": 0.843,
           "positiveRate": 1.0,
           "merchantGroupMember": false
         }
       },
       "available_usdt": 100.0,
-      "advertiser": "P2P-d74829zb",
-      "completion_rate": 0.962,
-      "monthly_orders": 50
+      "advertiser": "Jedo_Mukhtar",
+      "completion_rate": 0.843,
+      "monthly_orders": 32
     },
     {
-      "price": 13350.0,
-      "min_transaction_raw": 3.74,
-      "max_transaction_raw": 187.26,
+      "price": 13200.0,
+      "min_transaction_raw": 75.75,
+      "max_transaction_raw": 189.39,
       "raw_ad": {
-        "adNo": "12969299549394022400",
-        "price": 13350.0,
+        "adNo": "12969082673068195840",
+        "price": 13200.0,
         "fiat": "SDG",
         "fiatSymbol": "ج.س.",
         "fiatScale": 2,
         "asset": "USDT",
         "assetScale": 2,
         "priceScale": 2,
-        "minTransAmount": 3.74,
-        "maxTransAmount": 187.26,
-        "tradableAmount": 200.0,
+        "minTransAmount": 75.75,
+        "maxTransAmount": 189.39,
+        "tradableAmount": 632.44,
         "payTimeLimit": 15,
         "tradeMethods": [
           "BankofKhartoum"
         ],
         "advertiser": {
-          "nickName": "User-a0b54crx",
+          "nickName": "Dan-Ameen",
           "userType": "user",
-          "monthOrderCount": 149,
-          "monthFinishRate": 0.968,
-          "positiveRate": 1.0,
-          "merchantGroupMember": false
-        }
-      },
-      "available_usdt": 200.0,
-      "advertiser": "User-a0b54crx",
-      "completion_rate": 0.968,
-      "monthly_orders": 149
-    },
-    {
-      "price": 13379.0,
-      "min_transaction_raw": 149.48,
-      "max_transaction_raw": 5605.8,
-      "raw_ad": {
-        "adNo": "13958430717610352640",
-        "price": 13379.0,
-        "fiat": "SDG",
-        "fiatSymbol": "ج.س.",
-        "fiatScale": 2,
-        "asset": "USDT",
-        "assetScale": 2,
-        "priceScale": 2,
-        "minTransAmount": 149.48,
-        "maxTransAmount": 5605.8,
-        "tradableAmount": 973.8,
-        "payTimeLimit": 15,
-        "tradeMethods": [
-          "BankofKhartoum"
-        ],
-        "advertiser": {
-          "nickName": "UltraSwap",
-          "userType": "merchant",
-          "monthOrderCount": 322,
-          "monthFinishRate": 0.97,
-          "positiveRate": 0.99820466,
-          "merchantGroupMember": false
-        }
-      },
-      "available_usdt": 973.8,
-      "advertiser": "UltraSwap",
-      "completion_rate": 0.97,
-      "monthly_orders": 322
-    },
-    {
-      "price": 13499.0,
-      "min_transaction_raw": 0.37,
-      "max_transaction_raw": 185.19,
-      "raw_ad": {
-        "adNo": "12969085934279380992",
-        "price": 13499.0,
-        "fiat": "SDG",
-        "fiatSymbol": "ج.س.",
-        "fiatScale": 2,
-        "asset": "USDT",
-        "assetScale": 2,
-        "priceScale": 2,
-        "minTransAmount": 0.37,
-        "maxTransAmount": 185.19,
-        "tradableAmount": 166.7,
-        "payTimeLimit": 15,
-        "tradeMethods": [
-          "BankofKhartoum",
-          "OmdurmanNationalBank"
-        ],
-        "advertiser": {
-          "nickName": "electronUSDT",
-          "userType": "user",
-          "monthOrderCount": 150,
-          "monthFinishRate": 0.921,
-          "positiveRate": 0.98989898,
-          "merchantGroupMember": false
-        }
-      },
-      "available_usdt": 166.7,
-      "advertiser": "electronUSDT",
-      "completion_rate": 0.921,
-      "monthly_orders": 150
-    },
-    {
-      "price": 13499.99,
-      "min_transaction_raw": 3.7,
-      "max_transaction_raw": 111.11,
-      "raw_ad": {
-        "adNo": "12959602317045891072",
-        "price": 13499.99,
-        "fiat": "SDG",
-        "fiatSymbol": "ج.س.",
-        "fiatScale": 2,
-        "asset": "USDT",
-        "assetScale": 2,
-        "priceScale": 2,
-        "minTransAmount": 3.7,
-        "maxTransAmount": 111.11,
-        "tradableAmount": 112.89,
-        "payTimeLimit": 15,
-        "tradeMethods": [
-          "BankofKhartoum"
-        ],
-        "advertiser": {
-          "nickName": "Mosab_Altayrb",
-          "userType": "user",
-          "monthOrderCount": 308,
-          "monthFinishRate": 0.948,
-          "positiveRate": 1.0,
-          "merchantGroupMember": false
-        }
-      },
-      "available_usdt": 112.89,
-      "advertiser": "Mosab_Altayrb",
-      "completion_rate": 0.948,
-      "monthly_orders": 308
-    },
-    {
-      "price": 13500.0,
-      "min_transaction_raw": 1.48,
-      "max_transaction_raw": 74.07,
-      "raw_ad": {
-        "adNo": "12963677539730620416",
-        "price": 13500.0,
-        "fiat": "SDG",
-        "fiatSymbol": "ج.س.",
-        "fiatScale": 2,
-        "asset": "USDT",
-        "assetScale": 2,
-        "priceScale": 2,
-        "minTransAmount": 1.48,
-        "maxTransAmount": 74.07,
-        "tradableAmount": 72.62,
-        "payTimeLimit": 15,
-        "tradeMethods": [
-          "BankofKhartoum"
-        ],
-        "advertiser": {
-          "nickName": "Elzein-usdt",
-          "userType": "user",
-          "monthOrderCount": 12,
-          "monthFinishRate": 0.924,
-          "positiveRate": 0.99122807,
-          "merchantGroupMember": false
-        }
-      },
-      "available_usdt": 72.62,
-      "advertiser": "Elzein-usdt",
-      "completion_rate": 0.924,
-      "monthly_orders": 12
-    },
-    {
-      "price": 13500.0,
-      "min_transaction_raw": 0.37,
-      "max_transaction_raw": 185.18,
-      "raw_ad": {
-        "adNo": "12954894477674844160",
-        "price": 13500.0,
-        "fiat": "SDG",
-        "fiatSymbol": "ج.س.",
-        "fiatScale": 2,
-        "asset": "USDT",
-        "assetScale": 2,
-        "priceScale": 2,
-        "minTransAmount": 0.37,
-        "maxTransAmount": 185.18,
-        "tradableAmount": 1053.9,
-        "payTimeLimit": 15,
-        "tradeMethods": [
-          "BankofKhartoum"
-        ],
-        "advertiser": {
-          "nickName": "MOHYALDIN",
-          "userType": "user",
-          "monthOrderCount": 225,
-          "monthFinishRate": 0.9,
-          "positiveRate": 1.0,
-          "merchantGroupMember": false
-        }
-      },
-      "available_usdt": 1053.9,
-      "advertiser": "MOHYALDIN",
-      "completion_rate": 0.9,
-      "monthly_orders": 225
-    },
-    {
-      "price": 13698.99,
-      "min_transaction_raw": 7.29,
-      "max_transaction_raw": 182.49,
-      "raw_ad": {
-        "adNo": "12966981651020263424",
-        "price": 13698.99,
-        "fiat": "SDG",
-        "fiatSymbol": "ج.س.",
-        "fiatScale": 2,
-        "asset": "USDT",
-        "assetScale": 2,
-        "priceScale": 2,
-        "minTransAmount": 7.29,
-        "maxTransAmount": 182.49,
-        "tradableAmount": 250.01,
-        "payTimeLimit": 15,
-        "tradeMethods": [
-          "BankofKhartoum"
-        ],
-        "advertiser": {
-          "nickName": "akmsk1",
-          "userType": "user",
-          "monthOrderCount": 103,
+          "monthOrderCount": 324,
           "monthFinishRate": 1.0,
           "positiveRate": 1.0,
           "merchantGroupMember": false
         }
       },
-      "available_usdt": 250.01,
-      "advertiser": "akmsk1",
+      "available_usdt": 632.44,
+      "advertiser": "Dan-Ameen",
       "completion_rate": 1.0,
-      "monthly_orders": 103
-    },
-    {
-      "price": 13700.0,
-      "min_transaction_raw": 2.18,
-      "max_transaction_raw": 182.48,
-      "raw_ad": {
-        "adNo": "12966788966768992256",
-        "price": 13700.0,
-        "fiat": "SDG",
-        "fiatSymbol": "ج.س.",
-        "fiatScale": 2,
-        "asset": "USDT",
-        "assetScale": 2,
-        "priceScale": 2,
-        "minTransAmount": 2.18,
-        "maxTransAmount": 182.48,
-        "tradableAmount": 110.76,
-        "payTimeLimit": 15,
-        "tradeMethods": [
-          "mycashi",
-          "BankofKhartoum",
-          "fawry",
-          "SudaneseIslamicBank",
-          "OmdurmanNationalBank"
-        ],
-        "advertiser": {
-          "nickName": "P2P-bd402acu",
-          "userType": "user",
-          "monthOrderCount": 55,
-          "monthFinishRate": 0.917,
-          "positiveRate": 0.98387096,
-          "merchantGroupMember": false
-        }
-      },
-      "available_usdt": 110.76,
-      "advertiser": "P2P-bd402acu",
-      "completion_rate": 0.917,
-      "monthly_orders": 55
-    },
-    {
-      "price": 13800.0,
-      "min_transaction_raw": 0.36,
-      "max_transaction_raw": 100.0,
-      "raw_ad": {
-        "adNo": "12966449712720265216",
-        "price": 13800.0,
-        "fiat": "SDG",
-        "fiatSymbol": "ج.س.",
-        "fiatScale": 2,
-        "asset": "USDT",
-        "assetScale": 2,
-        "priceScale": 2,
-        "minTransAmount": 0.36,
-        "maxTransAmount": 100.0,
-        "tradableAmount": 75.07,
-        "payTimeLimit": 15,
-        "tradeMethods": [
-          "BankofKhartoum",
-          "mycashi",
-          "fawry"
-        ],
-        "advertiser": {
-          "nickName": "yuez9806",
-          "userType": "user",
-          "monthOrderCount": 59,
-          "monthFinishRate": 0.881,
-          "positiveRate": 1.0,
-          "merchantGroupMember": false
-        }
-      },
-      "available_usdt": 75.07,
-      "advertiser": "yuez9806",
-      "completion_rate": 0.881,
-      "monthly_orders": 59
-    },
-    {
-      "price": 13901.0,
-      "min_transaction_raw": 3.59,
-      "max_transaction_raw": 179.84,
-      "raw_ad": {
-        "adNo": "12954410715589246976",
-        "price": 13901.0,
-        "fiat": "SDG",
-        "fiatSymbol": "ج.س.",
-        "fiatScale": 2,
-        "asset": "USDT",
-        "assetScale": 2,
-        "priceScale": 2,
-        "minTransAmount": 3.59,
-        "maxTransAmount": 179.84,
-        "tradableAmount": 249.81,
-        "payTimeLimit": 15,
-        "tradeMethods": [
-          "BankofKhartoum",
-          "fawry",
-          "mycashi",
-          "OmdurmanNationalBank"
-        ],
-        "advertiser": {
-          "nickName": "SDG forever ",
-          "userType": "user",
-          "monthOrderCount": 37,
-          "monthFinishRate": 0.771,
-          "positiveRate": 1.0,
-          "merchantGroupMember": false
-        }
-      },
-      "available_usdt": 249.81,
-      "advertiser": "SDG forever ",
-      "completion_rate": 0.771,
-      "monthly_orders": 37
+      "monthly_orders": 324
     }
   ]
 }
